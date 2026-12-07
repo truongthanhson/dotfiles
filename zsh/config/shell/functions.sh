@@ -153,7 +153,7 @@ EOF
 # copies .nvim.lua and the fvm SDK pin (.fvmrc, .fvm/) from $main since both are gitignored
 swt() {
   local main="$HOME/projects/sakani-v4-mobile"
-  local vault="$HOME/vault/03-Resources/AI-Assistants/projects/sakani"
+  local vault="$HOME/agent-files/projects/sakani"
   local bootstrap="$HOME/projects/ai-dotfiles/scripts/bootstrap-project.sh"
 
   local build=0
